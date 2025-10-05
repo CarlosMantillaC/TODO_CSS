@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  webapp:
+    image: carlosmantillac/previo1-css:latest
+    container_name: previo1-css-hub
+    ports:
+      - "8081:80"
