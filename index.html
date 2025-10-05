@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TODO App</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+
+</head>
+
+<body>
+
+  <header>
+    <h1>Mis Tareas</h1>
+  </header>
+
+  <main>
+
+    <form id="task-form">
+
+      <input id="task-title" type="text" placeholder="Título" required/>
+
+      <input id="task-desc" type="text" placeholder="Descripción"/>
+
+      <input id="task-priority" type="number" placeholder="Prioridad (0-3)" min="0" max="3"/>
+
+      <input id="task-due" type="datetime-local"/>
+
+      <button type="submit">Agregar</button>
+
+    </form>
+
+    <ul id="tasks-list"></ul>
+
+  </main>
+
+</body>
+
+</html>

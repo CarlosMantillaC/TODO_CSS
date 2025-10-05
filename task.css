@@ -1,0 +1,55 @@
+body {
+    background-color: #f7fafc;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    font-family: sans-serif;
+}
+
+main {
+    width: 100%;
+    max-width: 36rem;
+    background-color: #fff;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border-radius: 0.25rem;
+    padding: 1.5rem;
+}
+
+h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+#task-content p {
+    margin-bottom: 0.5rem;
+}
+
+#task-content strong {
+    font-weight: 600;
+}
+
+.button-group {
+    margin-top: 1rem;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.button-group button, .button-group a {
+    color: #fff;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.25rem;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+#edit-task {
+    background-color: #4299e1;
+}
+
+.button-group a {
+    background-color: #a0aec0;
+}
